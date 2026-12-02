@@ -1,5 +1,5 @@
 {
-    "actualizado": "2026-12-02 13:38",
+    "actualizado": "2026-12-02 13:54",
     "fichas": {
         "CM001-051026": {
             "estatus": "EXPORTADA",
@@ -4131,11 +4131,11 @@
             "progreso": {
                 "revision": false,
                 "regreso": false,
-                "listo": false
+                "listo": true
             },
             "tramites": [
-                "EN_PROCESO",
-                "EN_PROCESO"
+                "LISTO_ENTREGA",
+                "LISTO_ENTREGA"
             ]
         },
         "CM020-061126": {
