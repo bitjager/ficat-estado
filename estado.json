@@ -1,5 +1,5 @@
 {
-    "actualizado": "2026-12-02 09:09",
+    "actualizado": "2026-12-02 09:34",
     "fichas": {
         "CM001-051026": {
             "estatus": "EXPORTADA",
@@ -840,19 +840,6 @@
                 "EN_PROCESO"
             ]
         },
-        "CM006-091026": {
-            "estatus": "EXPORTADA",
-            "fecha": "09\/10\/2026 · 11:24 hrs",
-            "creada": "2026-10-09",
-            "progreso": {
-                "revision": true,
-                "regreso": true,
-                "listo": true
-            },
-            "tramites": [
-                "ENTREGADO"
-            ]
-        },
         "CM007-091026": {
             "estatus": "EXPORTADA",
             "fecha": "09\/10\/2026 · 11:34 hrs",
@@ -1367,19 +1354,6 @@
                 "EN_PROCESO"
             ]
         },
-        "CM006-141026": {
-            "estatus": "EXPORTADA",
-            "fecha": "14\/10\/2026 · 10:38 hrs",
-            "creada": "2026-10-14",
-            "progreso": {
-                "revision": false,
-                "regreso": false,
-                "listo": true
-            },
-            "tramites": [
-                "ENTREGADO"
-            ]
-        },
         "CM007-141026": {
             "estatus": "EXPORTADA",
             "fecha": "14\/10\/2026 · 10:45 hrs",
@@ -1448,20 +1422,6 @@
                 "LISTO_ENTREGA",
                 "LISTO_ENTREGA",
                 "LISTO_ENTREGA"
-            ]
-        },
-        "CM013-141026": {
-            "estatus": "EXPORTADA",
-            "fecha": "14\/10\/2026 · 12:32 hrs",
-            "creada": "2026-10-14",
-            "progreso": {
-                "revision": true,
-                "regreso": true,
-                "listo": true
-            },
-            "tramites": [
-                "ENTREGADO",
-                "ENTREGADO"
             ]
         },
         "CM014-141026": {
@@ -6783,11 +6743,11 @@
             "creada": "2026-11-26",
             "progreso": {
                 "revision": true,
-                "regreso": false,
+                "regreso": true,
                 "listo": false
             },
             "tramites": [
-                "EN_ESTADO_CUENTA"
+                "EN_PROCESO"
             ]
         },
         "CM006-261126": {
