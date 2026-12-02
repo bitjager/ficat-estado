@@ -898,12 +898,12 @@
             "fecha": "09\/10\/2026 · 13:24 hrs",
             "creada": "2026-10-09",
             "progreso": {
-                "revision": false,
+                "revision": true,
                 "regreso": false,
                 "listo": false
             },
             "tramites": [
-                "EN_PROCESO"
+                "EN_ESTADO_CUENTA"
             ]
         },
         "CM013-091026": {
