@@ -6520,12 +6520,12 @@
             "fecha": "25\/11\/2026 · 10:11 hrs",
             "creada": "2026-11-25",
             "progreso": {
-                "revision": false,
+                "revision": true,
                 "regreso": false,
                 "listo": false
             },
             "tramites": [
-                "EN_PROCESO"
+                "EN_ESTADO_CUENTA"
             ]
         },
         "CM010-251126": {
