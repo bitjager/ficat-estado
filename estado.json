@@ -7599,6 +7599,25 @@
                 "LISTO_ENTREGA",
                 "EN_PROCESO"
             ]
+        },
+        "CM011-031226": {
+            "estatus": "GENERADA",
+            "fecha": "03\/12\/2026 · 13:15 hrs",
+            "creada": "2026-12-03",
+            "progreso": {
+                "revision": false,
+                "regreso": false,
+                "listo": false
+            },
+            "tramites": [
+                "EN_PROCESO",
+                "EN_PROCESO",
+                "EN_PROCESO",
+                "EN_PROCESO",
+                "EN_PROCESO",
+                "EN_PROCESO",
+                "EN_PROCESO"
+            ]
         }
     }
 }
