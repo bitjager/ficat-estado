@@ -133,7 +133,7 @@
             },
             "tramites": [
                 "EN_PROCESO",
-                "EN_PROCESO"
+                "REQUIERE_ATENCION"
             ]
         },
         "CM009-061026": {
