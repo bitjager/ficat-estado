@@ -6787,7 +6787,7 @@
             ]
         },
         "CM002-271126": {
-            "estatus": "GENERADA",
+            "estatus": "ATENDIDA",
             "fecha": "26\/11\/2026 · 14:50 hrs",
             "creada": "2026-11-26",
             "progreso": {
@@ -6796,7 +6796,7 @@
                 "listo": true
             },
             "tramites": [
-                "LISTO_ENTREGA"
+                "ENTREGADO"
             ]
         },
         "CM003-271126": {
