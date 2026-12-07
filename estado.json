@@ -1,49 +1,6 @@
 {
-    "actualizado": "2026-12-07 11:13",
+    "actualizado": "2026-12-07 11:29",
     "fichas": {
-        "CM008-081026": {
-            "estatus": "EXPORTADA",
-            "fecha": "08\/10\/2026 · 11:14 hrs",
-            "creada": "2026-10-08",
-            "progreso": {
-                "revision": false,
-                "regreso": false,
-                "listo": false
-            },
-            "tramites": [
-                "REQUIERE_ATENCION"
-            ]
-        },
-        "CM009-081026": {
-            "estatus": "EXPORTADA",
-            "fecha": "08\/10\/2026 · 11:26 hrs",
-            "creada": "2026-10-08",
-            "progreso": {
-                "revision": true,
-                "regreso": true,
-                "listo": true
-            },
-            "tramites": [
-                "LISTO_ENTREGA",
-                "LISTO_ENTREGA",
-                "LISTO_ENTREGA",
-                "LISTO_ENTREGA"
-            ]
-        },
-        "CM010-081026": {
-            "estatus": "EXPORTADA",
-            "fecha": "08\/10\/2026 · 11:27 hrs",
-            "creada": "2026-10-08",
-            "progreso": {
-                "revision": false,
-                "regreso": false,
-                "listo": false
-            },
-            "tramites": [
-                "EN_PROCESO",
-                "EN_PROCESO"
-            ]
-        },
         "CM011-081026": {
             "estatus": "EXPORTADA",
             "fecha": "08\/10\/2026 · 11:29 hrs",
@@ -7472,6 +7429,19 @@
             "tramites": [
                 "EN_PROCESO",
                 "EN_PROCESO",
+                "EN_PROCESO"
+            ]
+        },
+        "CM003-081226": {
+            "estatus": "GENERADA",
+            "fecha": "07\/12\/2026 · 11:29 hrs",
+            "creada": "2026-12-07",
+            "progreso": {
+                "revision": false,
+                "regreso": false,
+                "listo": false
+            },
+            "tramites": [
                 "EN_PROCESO"
             ]
         }
