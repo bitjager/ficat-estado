@@ -1,5 +1,5 @@
 {
-    "actualizado": "2026-12-07 11:11",
+    "actualizado": "2026-12-07 11:13",
     "fichas": {
         "CM008-081026": {
             "estatus": "EXPORTADA",
@@ -7459,6 +7459,21 @@
             "estatus": "CANCELADA",
             "fecha": "07\/12\/2026 · 11:09 hrs",
             "tramites": []
+        },
+        "CM015-071226": {
+            "estatus": "GENERADA",
+            "fecha": "07\/12\/2026 · 11:13 hrs",
+            "creada": "2026-12-07",
+            "progreso": {
+                "revision": false,
+                "regreso": false,
+                "listo": false
+            },
+            "tramites": [
+                "EN_PROCESO",
+                "EN_PROCESO",
+                "EN_PROCESO"
+            ]
         }
     }
 }
