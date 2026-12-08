@@ -7385,12 +7385,12 @@
             "fecha": "08\/12\/2026 · 08:45 hrs",
             "creada": "2026-12-08",
             "progreso": {
-                "revision": false,
+                "revision": true,
                 "regreso": false,
                 "listo": false
             },
             "tramites": [
-                "EN_PROCESO"
+                "EN_ESTADO_CUENTA"
             ]
         },
         "CM007-081226": {
