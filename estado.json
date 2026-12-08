@@ -1,19 +1,6 @@
 {
-    "actualizado": "2026-12-08 12:15",
+    "actualizado": "2026-12-08 12:35",
     "fichas": {
-        "CM010-091026": {
-            "estatus": "EXPORTADA",
-            "fecha": "09\/10\/2026 · 12:33 hrs",
-            "creada": "2026-10-09",
-            "progreso": {
-                "revision": false,
-                "regreso": false,
-                "listo": false
-            },
-            "tramites": [
-                "EN_PROCESO"
-            ]
-        },
         "CM011-091026": {
             "estatus": "EXPORTADA",
             "fecha": "09\/10\/2026 · 13:00 hrs",
@@ -7496,6 +7483,19 @@
                 "EN_PROCESO",
                 "EN_PROCESO",
                 "EN_PROCESO",
+                "EN_PROCESO"
+            ]
+        },
+        "CM017-081226": {
+            "estatus": "GENERADA",
+            "fecha": "08\/12\/2026 · 12:35 hrs",
+            "creada": "2026-12-08",
+            "progreso": {
+                "revision": false,
+                "regreso": false,
+                "listo": false
+            },
+            "tramites": [
                 "EN_PROCESO"
             ]
         }
