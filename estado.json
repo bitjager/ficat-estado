@@ -7531,12 +7531,12 @@
             "fecha": "09\/12\/2026 · 10:11 hrs",
             "creada": "2026-12-09",
             "progreso": {
-                "revision": false,
+                "revision": true,
                 "regreso": false,
                 "listo": false
             },
             "tramites": [
-                "EN_PROCESO"
+                "EN_ESTADO_CUENTA"
             ]
         },
         "CM009-091226": {
