@@ -7880,6 +7880,19 @@
                 "EN_PROCESO",
                 "EN_PROCESO"
             ]
+        },
+        "CM003-141226": {
+            "estatus": "GENERADA",
+            "fecha": "11\/12\/2026 · 09:35 hrs",
+            "creada": "2026-12-11",
+            "progreso": {
+                "revision": false,
+                "regreso": false,
+                "listo": false
+            },
+            "tramites": [
+                "EN_PROCESO"
+            ]
         }
     }
 }
