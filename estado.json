@@ -7530,6 +7530,19 @@
             "estatus": "CANCELADA",
             "fecha": "14\/12\/2026 · 10:08 hrs",
             "tramites": []
+        },
+        "CM004-151226": {
+            "estatus": "GENERADA",
+            "fecha": "14\/12\/2026 · 10:09 hrs",
+            "creada": "2026-12-14",
+            "progreso": {
+                "revision": false,
+                "regreso": false,
+                "listo": false
+            },
+            "tramites": [
+                "EN_PROCESO"
+            ]
         }
     }
 }
