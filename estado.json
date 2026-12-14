@@ -1,22 +1,6 @@
 {
-    "actualizado": "2026-12-14 12:31",
+    "actualizado": "2026-12-14 14:16",
     "fichas": {
-        "CM011-151026": {
-            "estatus": "EXPORTADA",
-            "fecha": "15\/10\/2026 · 12:32 hrs",
-            "creada": "2026-10-15",
-            "progreso": {
-                "revision": true,
-                "regreso": true,
-                "listo": true
-            },
-            "tramites": [
-                "LISTO_ENTREGA",
-                "LISTO_ENTREGA",
-                "LISTO_ENTREGA",
-                "LISTO_ENTREGA"
-            ]
-        },
         "CM001-161026": {
             "estatus": "EXPORTADA",
             "fecha": "16\/10\/2026 · 09:12 hrs",
