@@ -7315,12 +7315,12 @@
             "fecha": "14\/12\/2026 · 11:58 hrs",
             "creada": "2026-12-14",
             "progreso": {
-                "revision": false,
+                "revision": true,
                 "regreso": false,
                 "listo": false
             },
             "tramites": [
-                "EN_PROCESO"
+                "EN_ESTADO_CUENTA"
             ]
         },
         "CM013-141226": {
