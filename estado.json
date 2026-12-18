@@ -1,72 +1,6 @@
 {
-    "actualizado": "2026-12-18 10:34",
+    "actualizado": "2026-12-18 11:53",
     "fichas": {
-        "CM005-191026": {
-            "estatus": "EXPORTADA",
-            "fecha": "19\/10\/2026 · 10:55 hrs",
-            "creada": "2026-10-19",
-            "progreso": {
-                "revision": false,
-                "regreso": false,
-                "listo": false
-            },
-            "tramites": [
-                "EN_PROCESO"
-            ]
-        },
-        "CM006-191026": {
-            "estatus": "EXPORTADA",
-            "fecha": "19\/10\/2026 · 11:04 hrs",
-            "creada": "2026-10-19",
-            "progreso": {
-                "revision": false,
-                "regreso": false,
-                "listo": false
-            },
-            "tramites": [
-                "EN_PROCESO"
-            ]
-        },
-        "CM007-191026": {
-            "estatus": "EXPORTADA",
-            "fecha": "19\/10\/2026 · 11:17 hrs",
-            "creada": "2026-10-19",
-            "progreso": {
-                "revision": false,
-                "regreso": false,
-                "listo": true
-            },
-            "tramites": [
-                "ENTREGADO"
-            ]
-        },
-        "CM008-191026": {
-            "estatus": "EXPORTADA",
-            "fecha": "19\/10\/2026 · 11:41 hrs",
-            "creada": "2026-10-19",
-            "progreso": {
-                "revision": false,
-                "regreso": false,
-                "listo": false
-            },
-            "tramites": [
-                "EN_PROCESO",
-                "EN_PROCESO"
-            ]
-        },
-        "CM009-191026": {
-            "estatus": "EXPORTADA",
-            "fecha": "19\/10\/2026 · 11:46 hrs",
-            "creada": "2026-10-19",
-            "progreso": {
-                "revision": false,
-                "regreso": false,
-                "listo": false
-            },
-            "tramites": [
-                "EN_PROCESO"
-            ]
-        },
         "CM010-191026": {
             "estatus": "EXPORTADA",
             "fecha": "19\/10\/2026 · 12:05 hrs",
@@ -192,19 +126,6 @@
             },
             "tramites": [
                 "LISTO_ENTREGA"
-            ]
-        },
-        "CM004-201026": {
-            "estatus": "EXPORTADA",
-            "fecha": "20\/10\/2026 · 10:04 hrs",
-            "creada": "2026-10-20",
-            "progreso": {
-                "revision": false,
-                "regreso": false,
-                "listo": true
-            },
-            "tramites": [
-                "ENTREGADO"
             ]
         },
         "CM005-201026": {
@@ -471,19 +392,6 @@
                 "EN_PROCESO"
             ]
         },
-        "CM012-211026": {
-            "estatus": "EXPORTADA",
-            "fecha": "21\/10\/2026 · 12:18 hrs",
-            "creada": "2026-10-21",
-            "progreso": {
-                "revision": true,
-                "regreso": true,
-                "listo": true
-            },
-            "tramites": [
-                "ENTREGADO"
-            ]
-        },
         "CM013-211026": {
             "estatus": "EXPORTADA",
             "fecha": "21\/10\/2026 · 12:40 hrs",
@@ -683,19 +591,6 @@
                 "EN_PROCESO"
             ]
         },
-        "CM003-261026": {
-            "estatus": "EXPORTADA",
-            "fecha": "26\/10\/2026 · 09:20 hrs",
-            "creada": "2026-10-26",
-            "progreso": {
-                "revision": true,
-                "regreso": true,
-                "listo": true
-            },
-            "tramites": [
-                "ENTREGADO"
-            ]
-        },
         "CM004-261026": {
             "estatus": "EXPORTADA",
             "fecha": "26\/10\/2026 · 09:30 hrs",
@@ -844,19 +739,6 @@
                 "EN_PROCESO",
                 "EN_PROCESO",
                 "EN_PROCESO"
-            ]
-        },
-        "CM015-261026": {
-            "estatus": "EXPORTADA",
-            "fecha": "26\/10\/2026 · 11:07 hrs",
-            "creada": "2026-10-26",
-            "progreso": {
-                "revision": true,
-                "regreso": true,
-                "listo": true
-            },
-            "tramites": [
-                "ENTREGADO"
             ]
         },
         "CM016-261026": {
@@ -1301,19 +1183,6 @@
             },
             "tramites": [
                 "LISTO_ENTREGA"
-            ]
-        },
-        "CM010-281026": {
-            "estatus": "EXPORTADA",
-            "fecha": "28\/10\/2026 · 13:09 hrs",
-            "creada": "2026-10-28",
-            "progreso": {
-                "revision": false,
-                "regreso": false,
-                "listo": true
-            },
-            "tramites": [
-                "ENTREGADO"
             ]
         },
         "CM011-281026": {
