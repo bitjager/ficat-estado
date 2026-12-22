@@ -117,6 +117,10 @@
   .badge-estadocuenta { background:#dce7f5; color:#2f5d8a; }
   /* Requiere atención: naranja de aviso, a juego con FICAT. */
   .badge-atencion { background:#f5ddc9; color:#954f11; }
+  /* Migración 91 de FICAT: indicaciones de Catastro cuando un trámite requiere atención */
+  .tramite-indicacion { margin-top: 6px; background: #fdf3ea; border-left: 3px solid #954f11; border-radius: 6px;
+    padding: 7px 10px; font-size: 13px; line-height: 1.4; white-space: pre-line; overflow-wrap: anywhere; }
+  .tramite-indicacion b { display: block; font-size: 10.5px; letter-spacing: .4px; text-transform: uppercase; color: #954f11; }
 
   .aviso-cancelada, .aviso-error, .aviso-noencontrado {
     border-radius: var(--radio);
@@ -392,7 +396,8 @@
     var lleno = [true, s2, revision, regreso, listo];             // s1, s2, s3, s4a, s4b
     var paso = (listo || regreso) ? 4 : revision ? 3 : s2 ? 2 : 1;   // tras regresar de revisión ya va en el tramo final
     var texto;
-    if (pausa)            texto = '<strong>En pausa:</strong> uno de tus trámites requiere tu atención. Preséntate en el Departamento de Catastro.';
+    var conIndic = (datos.mensajes || []).some(function (m) { return !!m; });
+    if (pausa)            texto = '<strong>En pausa:</strong> uno de tus trámites requiere tu atención. ' + (conIndic ? 'Lee las indicaciones y preséntate' : 'Preséntate') + ' en el Departamento de Catastro.';
     else if (listo)       texto = '<strong>¡Listo!</strong> Tus trámites están listos para entrega.';
     else if (regreso)     texto = 'Terminó la revisión. <strong>Estamos preparando tu entrega.</strong>';
     else if (revision)    texto = 'Tu ficha está en <strong>revisión y validación</strong>.';
@@ -420,6 +425,17 @@
       '</div>';
   }
 
+  // Migración 91 de FICAT: lo que escribió Catastro al marcar «Requiere atención». Se muestra como TEXTO, nunca como HTML.
+  function indicacionHtml(estado, msg) {
+    if (estado !== 'REQUIERE_ATENCION' || !msg) return '';
+    return '<div class="tramite-indicacion"><b>Indicaciones de Catastro</b>' + escTexto(msg) + '</div>';
+  }
+  function escTexto(s) {
+    return String(s).replace(/[&<>"']/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+    });
+  }
+
   function mostrarFicha(folio, datos, actualizado) {
     var filas = '';
     var numerosListos = [];
@@ -430,6 +446,7 @@
         '<div class="tramite-num">' + (i + 1) + '</div>' +
         '<div class="tramite-info">' +
           '<span class="badge ' + et.clase + '">' + et.texto + '</span>' +
+          indicacionHtml(estado, (datos.mensajes || [])[i]) +
         '</div>' +
       '</div>';
     });
