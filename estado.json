@@ -5700,7 +5700,7 @@
             },
             "tramites": [
                 "ENTREGADO",
-                "LISTO_ENTREGA"
+                "ENTREGADO"
             ]
         },
         "CM012-081226": {
