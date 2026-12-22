@@ -7184,7 +7184,7 @@
             ]
         },
         "CM008-221226": {
-            "estatus": "GENERADA",
+            "estatus": "ATENDIDA",
             "fecha": "22\/12\/2026 · 11:49 hrs",
             "creada": "2026-12-22",
             "progreso": {
@@ -7193,7 +7193,7 @@
                 "listo": true
             },
             "tramites": [
-                "LISTO_ENTREGA"
+                "ENTREGADO"
             ]
         },
         "CM005-231226": {
