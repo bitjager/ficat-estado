@@ -1,6 +1,387 @@
 {
-    "actualizado": "2026-12-22 16:17",
+    "actualizado": "2026-12-23 09:29",
     "fichas": {
+        "CM005-220726": {
+            "estatus": "EXPORTADA",
+            "fecha": "22\/07\/2026 · 09:37 hrs",
+            "creada": "2026-07-22",
+            "progreso": {
+                "revision": false,
+                "regreso": false,
+                "listo": false
+            },
+            "tramites": [
+                "EN_PROCESO",
+                "REQUIERE_ATENCION"
+            ]
+        },
+        "CM020-270726": {
+            "estatus": "EXPORTADA",
+            "fecha": "27\/07\/2026 · 14:18 hrs",
+            "creada": "2026-07-27",
+            "progreso": {
+                "revision": true,
+                "regreso": true,
+                "listo": false
+            },
+            "tramites": [
+                "ENTREGADO",
+                "REQUIERE_ATENCION"
+            ]
+        },
+        "CM016-290726": {
+            "estatus": "EXPORTADA",
+            "fecha": "29\/07\/2026 · 12:58 hrs",
+            "creada": "2026-07-29",
+            "progreso": {
+                "revision": false,
+                "regreso": false,
+                "listo": false
+            },
+            "tramites": [
+                "REQUIERE_ATENCION",
+                "LISTO_ENTREGA"
+            ]
+        },
+        "CM010-050826": {
+            "estatus": "EXPORTADA",
+            "fecha": "05\/08\/2026 · 12:44 hrs",
+            "creada": "2026-08-05",
+            "progreso": {
+                "revision": true,
+                "regreso": true,
+                "listo": false
+            },
+            "tramites": [
+                "LISTO_ENTREGA",
+                "REQUIERE_ATENCION"
+            ]
+        },
+        "CM011-110826": {
+            "estatus": "EXPORTADA",
+            "fecha": "11\/08\/2026 · 10:14 hrs",
+            "creada": "2026-08-11",
+            "progreso": {
+                "revision": false,
+                "regreso": false,
+                "listo": false
+            },
+            "tramites": [
+                "REQUIERE_ATENCION",
+                "EN_PROCESO"
+            ]
+        },
+        "CM014-110826": {
+            "estatus": "EXPORTADA",
+            "fecha": "11\/08\/2026 · 10:48 hrs",
+            "creada": "2026-08-11",
+            "progreso": {
+                "revision": false,
+                "regreso": false,
+                "listo": false
+            },
+            "tramites": [
+                "REQUIERE_ATENCION",
+                "EN_PROCESO"
+            ]
+        },
+        "CM010-120826": {
+            "estatus": "EXPORTADA",
+            "fecha": "12\/08\/2026 · 10:28 hrs",
+            "creada": "2026-08-12",
+            "progreso": {
+                "revision": true,
+                "regreso": true,
+                "listo": false
+            },
+            "tramites": [
+                "REQUIERE_ATENCION",
+                "EN_PROCESO",
+                "EN_PROCESO",
+                "EN_PROCESO",
+                "EN_PROCESO",
+                "EN_PROCESO",
+                "EN_PROCESO",
+                "EN_PROCESO"
+            ]
+        },
+        "CM018-130826": {
+            "estatus": "EXPORTADA",
+            "fecha": "13\/08\/2026 · 11:39 hrs",
+            "creada": "2026-08-13",
+            "progreso": {
+                "revision": false,
+                "regreso": false,
+                "listo": false
+            },
+            "tramites": [
+                "REQUIERE_ATENCION"
+            ]
+        },
+        "CM017-010926": {
+            "estatus": "EXPORTADA",
+            "fecha": "01\/09\/2026 · 12:26 hrs",
+            "creada": "2026-09-01",
+            "progreso": {
+                "revision": false,
+                "regreso": false,
+                "listo": false
+            },
+            "tramites": [
+                "REQUIERE_ATENCION"
+            ]
+        },
+        "CM010-020926": {
+            "estatus": "EXPORTADA",
+            "fecha": "02\/09\/2026 · 10:48 hrs",
+            "creada": "2026-09-02",
+            "progreso": {
+                "revision": true,
+                "regreso": true,
+                "listo": false
+            },
+            "tramites": [
+                "REQUIERE_ATENCION",
+                "REQUIERE_ATENCION"
+            ]
+        },
+        "CM010-040926": {
+            "estatus": "EXPORTADA",
+            "fecha": "04\/09\/2026 · 10:29 hrs",
+            "creada": "2026-09-04",
+            "progreso": {
+                "revision": false,
+                "regreso": false,
+                "listo": false
+            },
+            "tramites": [
+                "REQUIERE_ATENCION"
+            ]
+        },
+        "CM009-100926": {
+            "estatus": "EXPORTADA",
+            "fecha": "10\/09\/2026 · 10:57 hrs",
+            "creada": "2026-09-10",
+            "progreso": {
+                "revision": false,
+                "regreso": false,
+                "listo": false
+            },
+            "tramites": [
+                "REQUIERE_ATENCION"
+            ]
+        },
+        "CM023-170926": {
+            "estatus": "EXPORTADA",
+            "fecha": "17\/09\/2026 · 13:39 hrs",
+            "creada": "2026-09-17",
+            "progreso": {
+                "revision": false,
+                "regreso": false,
+                "listo": false
+            },
+            "tramites": [
+                "REQUIERE_ATENCION"
+            ]
+        },
+        "CM003-180926": {
+            "estatus": "EXPORTADA",
+            "fecha": "18\/09\/2026 · 09:13 hrs",
+            "creada": "2026-09-18",
+            "progreso": {
+                "revision": false,
+                "regreso": false,
+                "listo": false
+            },
+            "tramites": [
+                "REQUIERE_ATENCION"
+            ]
+        },
+        "CM014-240926": {
+            "estatus": "EXPORTADA",
+            "fecha": "24\/09\/2026 · 11:07 hrs",
+            "creada": "2026-09-24",
+            "progreso": {
+                "revision": false,
+                "regreso": false,
+                "listo": false
+            },
+            "tramites": [
+                "REQUIERE_ATENCION"
+            ]
+        },
+        "CM015-240926": {
+            "estatus": "EXPORTADA",
+            "fecha": "24\/09\/2026 · 11:19 hrs",
+            "creada": "2026-09-24",
+            "progreso": {
+                "revision": false,
+                "regreso": false,
+                "listo": false
+            },
+            "tramites": [
+                "REQUIERE_ATENCION"
+            ]
+        },
+        "CM013-250926": {
+            "estatus": "EXPORTADA",
+            "fecha": "25\/09\/2026 · 11:55 hrs",
+            "creada": "2026-09-25",
+            "progreso": {
+                "revision": false,
+                "regreso": false,
+                "listo": false
+            },
+            "tramites": [
+                "REQUIERE_ATENCION"
+            ]
+        },
+        "CM002-280926": {
+            "estatus": "EXPORTADA",
+            "fecha": "28\/09\/2026 · 10:01 hrs",
+            "creada": "2026-09-28",
+            "progreso": {
+                "revision": true,
+                "regreso": true,
+                "listo": false
+            },
+            "tramites": [
+                "REQUIERE_ATENCION"
+            ]
+        },
+        "CM024-290926": {
+            "estatus": "EXPORTADA",
+            "fecha": "29\/09\/2026 · 14:28 hrs",
+            "creada": "2026-09-29",
+            "progreso": {
+                "revision": false,
+                "regreso": false,
+                "listo": false
+            },
+            "tramites": [
+                "REQUIERE_ATENCION"
+            ]
+        },
+        "CM008-061026": {
+            "estatus": "EXPORTADA",
+            "fecha": "06\/10\/2026 · 10:14 hrs",
+            "creada": "2026-10-06",
+            "progreso": {
+                "revision": true,
+                "regreso": true,
+                "listo": false
+            },
+            "tramites": [
+                "REQUIERE_ATENCION",
+                "REQUIERE_ATENCION"
+            ]
+        },
+        "CM008-081026": {
+            "estatus": "EXPORTADA",
+            "fecha": "08\/10\/2026 · 11:14 hrs",
+            "creada": "2026-10-08",
+            "progreso": {
+                "revision": false,
+                "regreso": false,
+                "listo": false
+            },
+            "tramites": [
+                "REQUIERE_ATENCION"
+            ]
+        },
+        "CM011-091026": {
+            "estatus": "EXPORTADA",
+            "fecha": "09\/10\/2026 · 13:00 hrs",
+            "creada": "2026-10-09",
+            "progreso": {
+                "revision": true,
+                "regreso": true,
+                "listo": false
+            },
+            "tramites": [
+                "REQUIERE_ATENCION"
+            ]
+        },
+        "CM005-151026": {
+            "estatus": "EXPORTADA",
+            "fecha": "15\/10\/2026 · 10:45 hrs",
+            "creada": "2026-10-15",
+            "progreso": {
+                "revision": false,
+                "regreso": false,
+                "listo": false
+            },
+            "tramites": [
+                "REQUIERE_ATENCION"
+            ]
+        },
+        "CM005-161026": {
+            "estatus": "EXPORTADA",
+            "fecha": "16\/10\/2026 · 10:46 hrs",
+            "creada": "2026-10-16",
+            "progreso": {
+                "revision": true,
+                "regreso": true,
+                "listo": false
+            },
+            "tramites": [
+                "REQUIERE_ATENCION",
+                "REQUIERE_ATENCION",
+                "REQUIERE_ATENCION"
+            ]
+        },
+        "CM016-201026": {
+            "estatus": "EXPORTADA",
+            "fecha": "20\/10\/2026 · 15:49 hrs",
+            "creada": "2026-10-20",
+            "progreso": {
+                "revision": false,
+                "regreso": false,
+                "listo": false
+            },
+            "tramites": [
+                "REQUIERE_ATENCION"
+            ]
+        },
+        "CM002-211026": {
+            "estatus": "EXPORTADA",
+            "fecha": "21\/10\/2026 · 09:48 hrs",
+            "creada": "2026-10-21",
+            "progreso": {
+                "revision": true,
+                "regreso": true,
+                "listo": false
+            },
+            "tramites": [
+                "REQUIERE_ATENCION"
+            ]
+        },
+        "CM004-221026": {
+            "estatus": "EXPORTADA",
+            "fecha": "22\/10\/2026 · 09:12 hrs",
+            "creada": "2026-10-22",
+            "progreso": {
+                "revision": false,
+                "regreso": false,
+                "listo": false
+            },
+            "tramites": [
+                "REQUIERE_ATENCION"
+            ]
+        },
+        "CM007-221026": {
+            "estatus": "EXPORTADA",
+            "fecha": "22\/10\/2026 · 10:19 hrs",
+            "creada": "2026-10-22",
+            "progreso": {
+                "revision": true,
+                "regreso": true,
+                "listo": false
+            },
+            "tramites": [
+                "REQUIERE_ATENCION"
+            ]
+        },
         "CM001-261026": {
             "estatus": "EXPORTADA",
             "fecha": "26\/10\/2026 · 08:50 hrs",
