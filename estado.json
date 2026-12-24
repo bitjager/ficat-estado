@@ -6831,7 +6831,7 @@
             ]
         },
         "CM013-141226": {
-            "estatus": "GENERADA",
+            "estatus": "ATENDIDA",
             "fecha": "14\/12\/2026 · 11:59 hrs",
             "creada": "2026-12-14",
             "progreso": {
@@ -6840,7 +6840,7 @@
                 "listo": true
             },
             "tramites": [
-                "LISTO_ENTREGA"
+                "ENTREGADO"
             ]
         },
         "CM007-151226": {
