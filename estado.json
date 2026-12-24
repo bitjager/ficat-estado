@@ -1,5 +1,5 @@
 {
-    "actualizado": "2026-12-24 15:03",
+    "actualizado": "2026-12-24 17:19",
     "fichas": {
         "CM005-220726": {
             "estatus": "EXPORTADA",
@@ -182,6 +182,9 @@
             },
             "tramites": [
                 "REQUIERE_ATENCION"
+            ],
+            "mensajes": [
+                "FAVOR DE PRESENTARSE PARA QUE SE LE FECHA DE CUANDO IRIAN A MEDIR, ES NECESARIO IR A CHECAR EN FISICO · Datos que no coinciden"
             ]
         },
         "CM003-180926": {
