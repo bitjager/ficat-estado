@@ -1,5 +1,5 @@
 {
-    "actualizado": "2026-12-29 15:46",
+    "actualizado": "2026-12-29 16:36",
     "fichas": {
         "CM005-220726": {
             "estatus": "EXPORTADA",
@@ -2355,19 +2355,6 @@
                 "LISTO_ENTREGA"
             ]
         },
-        "CM004-181126": {
-            "estatus": "EXPORTADA",
-            "fecha": "18\/11\/2026 · 09:22 hrs",
-            "creada": "2026-11-18",
-            "progreso": {
-                "revision": true,
-                "regreso": true,
-                "listo": true
-            },
-            "tramites": [
-                "ENTREGADO"
-            ]
-        },
         "CM005-181126": {
             "estatus": "EXPORTADA",
             "fecha": "18\/11\/2026 · 09:51 hrs",
@@ -3378,19 +3365,6 @@
             "tramites": [
                 "EN_PROCESO",
                 "LISTO_ENTREGA"
-            ]
-        },
-        "CM005-251126": {
-            "estatus": "EXPORTADA",
-            "fecha": "25\/11\/2026 · 09:00 hrs",
-            "creada": "2026-11-25",
-            "progreso": {
-                "revision": true,
-                "regreso": true,
-                "listo": true
-            },
-            "tramites": [
-                "ENTREGADO"
             ]
         },
         "CM006-251126": {
@@ -4626,19 +4600,6 @@
                 "EN_PROCESO"
             ]
         },
-        "CM015-031226": {
-            "estatus": "EXPORTADA",
-            "fecha": "03\/12\/2026 · 15:12 hrs",
-            "creada": "2026-12-03",
-            "progreso": {
-                "revision": false,
-                "regreso": false,
-                "listo": true
-            },
-            "tramites": [
-                "ENTREGADO"
-            ]
-        },
         "CM001-041226": {
             "estatus": "EXPORTADA",
             "fecha": "03\/12\/2026 · 15:39 hrs",
@@ -5184,20 +5145,6 @@
                 "EN_PROCESO"
             ]
         },
-        "CM011-081226": {
-            "estatus": "EXPORTADA",
-            "fecha": "08\/12\/2026 · 09:34 hrs",
-            "creada": "2026-12-08",
-            "progreso": {
-                "revision": false,
-                "regreso": false,
-                "listo": true
-            },
-            "tramites": [
-                "ENTREGADO",
-                "ENTREGADO"
-            ]
-        },
         "CM012-081226": {
             "estatus": "EXPORTADA",
             "fecha": "08\/12\/2026 · 09:46 hrs",
@@ -5416,10 +5363,10 @@
             "progreso": {
                 "revision": false,
                 "regreso": false,
-                "listo": false
+                "listo": true
             },
             "tramites": [
-                "EN_PROCESO"
+                "ENTREGADO"
             ]
         },
         "CM010-091226": {
@@ -6233,19 +6180,6 @@
                 "EN_PROCESO"
             ]
         },
-        "CM002-171226": {
-            "estatus": "ATENDIDA",
-            "fecha": "16\/12\/2026 · 10:23 hrs",
-            "creada": "2026-12-16",
-            "progreso": {
-                "revision": false,
-                "regreso": false,
-                "listo": true
-            },
-            "tramites": [
-                "ENTREGADO"
-            ]
-        },
         "CM010-161226": {
             "estatus": "GENERADA",
             "fecha": "16\/12\/2026 · 10:30 hrs",
@@ -6678,19 +6612,6 @@
                 "EN_PROCESO"
             ]
         },
-        "CM008-221226": {
-            "estatus": "ATENDIDA",
-            "fecha": "22\/12\/2026 · 11:49 hrs",
-            "creada": "2026-12-22",
-            "progreso": {
-                "revision": false,
-                "regreso": false,
-                "listo": true
-            },
-            "tramites": [
-                "ENTREGADO"
-            ]
-        },
         "CM005-231226": {
             "estatus": "GENERADA",
             "fecha": "22\/12\/2026 · 12:54 hrs",
@@ -6729,19 +6650,6 @@
             "tramites": [
                 "EN_PROCESO",
                 "EN_PROCESO"
-            ]
-        },
-        "CM011-221226": {
-            "estatus": "ATENDIDA",
-            "fecha": "22\/12\/2026 · 14:01 hrs",
-            "creada": "2026-12-22",
-            "progreso": {
-                "revision": false,
-                "regreso": false,
-                "listo": true
-            },
-            "tramites": [
-                "ENTREGADO"
             ]
         },
         "CM006-231226": {
